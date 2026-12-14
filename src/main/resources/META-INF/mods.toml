@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="skk4mc"
+version="${file.jarVersion}"
+displayName="SKK4MC"
+authors="laddge"
+description='''
+チャット欄などのテキスト入力欄で、SKK方式の日本語入力ができるクライアント専用Mod。
+Ctrl+J でかなモード、l で英字に戻ります。
+'''
+# クライアント専用：サーバー側に無くても接続できる
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.skk4mc]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.skk4mc]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="CLIENT"

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.skk4mc.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "skk4mc.refmap.json",
+  "client": [
+    "AbstractSignEditScreenMixin",
+    "BookEditScreenMixin",
+    "CreativeModeInventoryScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
